@@ -1,0 +1,4 @@
+[lfs]
+	url = http://207.241.172.183/r21lfs1a5a2c01/lfs
+[lfs "http://207.241.172.183/r21lfs1a5a2c01/lfs"]
+	access = basic
